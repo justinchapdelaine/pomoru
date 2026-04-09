@@ -4,6 +4,16 @@
 
 ## User settings
 xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+## macOS
+.DS_Store
+
+## Xcode build products
+DerivedData/
+build/
 
 ## Obj-C/Swift specific
 *.hmap
